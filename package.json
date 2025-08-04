@@ -1,0 +1,31 @@
+{
+  "name": "zopio-social-scheduler",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "start": "turbo run start",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "prisma:generate": "cd apps/web && npx prisma generate",
+    "prisma:push": "cd apps/web && npx prisma db push",
+    "prisma:migrate": "cd apps/web && npx prisma migrate dev"
+  },
+  "devDependencies": {
+    "turbo": "^1.13.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@auth/prisma-adapter": "^2.10.0",
+    "react-hot-toast": "^2.5.2",
+    "resend": "^4.8.0"
+  }
+}
